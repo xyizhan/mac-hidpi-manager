@@ -1,14 +1,30 @@
 # mac-hidpi-manager
 
-**简体中文** | [English](README.md)
+<p align="center">
+  <img src="docs/assets/hero-banner.png" alt="HiDPI Manager 效果预览" width="100%" />
+</p>
+
+<p align="center">
+  <strong>简体中文</strong> · <a href="README.md">English</a> ·
+  <a href="https://github.com/xyizhan/mac-hidpi-manager/releases">下载 DMG 安装包</a> ·
+  <a href="LICENSE">MIT 协议</a>
+</p>
 
 一款**零第三方依赖、完全开源免费**的 macOS 原生外接显示器 HiDPI（视网膜缩放）管理工具，提供**可视化原生桌面 App** 与 **轻量命令行工具（CLI）**。
+
+<p align="center">
+  <img src="docs/assets/before-after-comparison.png" alt="2K 显示器原生 LoDPI 与开启 HiDPI 2x 效果对比" width="100%" />
+</p>
 
 专为解决 **Mac 外接 2K（2560×1440）及带鱼屏显示器时“字体图标太小、发细锯齿，调低分辨率又整屏发糊”** 的痛点而构建。
 
 ---
 
 ## 核心特性
+
+<p align="center">
+  <img src="docs/assets/app-and-cli-overview.png" alt="原生桌面 App 与零依赖命令行总览" width="100%" />
+</p>
 
 - **纯原生 macOS 桌面应用（`HiDPI Manager.app`）**
   - 使用 Swift + SwiftUI + CoreGraphics 原生编写，支持 Apple Silicon（M1–M5）与 Intel 通用二进制（Universal Binary），体积极小、零第三方闭源依赖。

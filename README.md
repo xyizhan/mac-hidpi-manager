@@ -1,6 +1,14 @@
 # mac-hidpi-manager
 
-[简体中文](README_zh.md) | **English**
+<p align="center">
+  <img src="docs/assets/hero-banner.png" alt="HiDPI Manager Hero Banner" width="100%" />
+</p>
+
+<p align="center">
+  <a href="README_zh.md">简体中文</a> · <strong>English</strong> ·
+  <a href="https://github.com/xyizhan/mac-hidpi-manager/releases">Download DMG</a> ·
+  <a href="LICENSE">MIT License</a>
+</p>
 
 A **zero-dependency, open-source macOS native app and CLI** for enabling and managing **HiDPI (Retina) scaling** on external monitors (especially 2K / QHD 2560×1440 and ultrawide displays on Apple Silicon & Intel Macs).
 
@@ -9,6 +17,10 @@ Built purely with **Swift / SwiftUI / CoreGraphics** and **Python 3 stdlib** —
 ---
 
 ## Why?
+
+<p align="center">
+  <img src="docs/assets/before-after-comparison.png" alt="Before vs After HiDPI Comparison" width="100%" />
+</p>
 
 When connecting a 2K (2560×1440) or ultrawide external monitor to macOS:
 - Native 1:1 resolution (`LoDPI`) makes text and UI elements physically small and thin/aliased.
@@ -19,6 +31,10 @@ macOS natively supports **Display Overrides** (`/Library/Displays/Contents/Resou
 ---
 
 ## Features
+
+<p align="center">
+  <img src="docs/assets/app-and-cli-overview.png" alt="Native GUI App and Zero-Dependency CLI Overview" width="100%" />
+</p>
 
 - **Native macOS Desktop App (`HiDPI Manager.app`)**
   - Live display inspector: model name, Vendor/Product ID, physical dimensions, active UI resolution, render canvas pixels, and HiDPI status badge.
