@@ -1,0 +1,31 @@
+name: Build and Test
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+
+jobs:
+  build-and-test:
+    runs-on: macos-14
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Run CLI unit tests
+        run: python3 -m unittest discover -s cli -v
+
+      - name: Build Universal macOS App
+        run: ./scripts/build-app.sh --universal
+
+      - name: Package DMG
+        run: ./scripts/package-dmg.sh
+
+      - name: Upload build artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: HiDPI-Manager-universal
+          path: |
+            dist/*.dmg
+            dist/*.sha256
